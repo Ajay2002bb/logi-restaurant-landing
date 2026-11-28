@@ -1,0 +1,4 @@
+Browser,Version,OS,Viewport,Test_Date,Result,Notes,Evidence
+Chrome,Not available,Container environment,375,2026-11-28,NOT RUN,No interactive browser execution available in this environment; do not treat as verified.,
+Firefox,Not available,Container environment,768,2026-11-28,NOT RUN,No interactive browser execution available in this environment; do not treat as verified.,
+Edge,Not available,Container environment,1440,2026-11-28,NOT RUN,No interactive browser execution available in this environment; do not treat as verified.,

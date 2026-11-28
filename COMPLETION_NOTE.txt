@@ -1,0 +1,13 @@
+LOGI RESTAURANT GLOBAL — DELIVERY STATUS
+Job ID: 1bA5HN9w3W5uBDuuT6uz
+Assignment Ref: 29bT5XQTQ8dsIdUpgXznYqNNlMY2_1bA5HN9w3W5uBDuuT6uz
+Date prepared: 28 November 2026
+
+SOURCE PROJECT: logi-restaurant-delivery.zip (React/Vite source and local API)
+Repository: NOT CREATED — freelancer must create/push repository and grant reviewer access.
+Staging: NOT DEPLOYED — no live staging URL has been published.
+Build: NOT VERIFIED — npm install timed out in this environment; Vite dependency was not installed and npm run build could not run.
+API: Local smoke test passed. Valid payload returned HTTP 201 with request ID; invalid payload returned HTTP 422. Test database was removed after test.
+Visual/browser QA: Source and responsive styles implemented; interactive browser checks and screenshot comparisons remain NOT RUN. See QA_TEST_CASES.csv and BROWSER_TEST_LOG.csv for honest status.
+
+Important: The form is a reservation-request intake, not a booking confirmation. The default API endpoint is localhost for local development only. Configure an HTTPS backend before staging deployment. Never commit .env or SQLite customer records.

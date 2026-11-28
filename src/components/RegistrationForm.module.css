@@ -1,0 +1,19 @@
+.reservations { background: #e8f0e6; padding: clamp(2.5rem, 4.5vw, 4rem) 0; }
+.container { width: min(100% - 3rem, var(--page-width)); margin: 0 auto; }
+.reservations h2 { margin: 0; font-size: clamp(2.1rem, 4vw, 3.2rem); line-height: 1.15; }
+.subtitle { margin: .65rem 0 1.8rem; color: var(--muted); }
+.form { padding: clamp(1.25rem, 3vw, 2rem); background: white; border-radius: var(--radius); }
+.fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.field { display: flex; flex-direction: column; gap: .65rem; min-width: 0; }
+.field label { font-size: .82rem; font-weight: 600; }
+.field input { width: 100%; min-height: 2.8rem; padding: .7rem .85rem; border: 1px solid #d6e0d5; border-radius: .45rem; color: var(--text); background: #f8faf7; }
+.field input:focus { border-color: var(--leaf); }
+.formBottom { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.5rem; }
+.consent { display: flex; align-items: flex-start; gap: .55rem; color: var(--muted); font-size: .8rem; line-height: 1.45; }
+.consent input { margin-top: .15rem; accent-color: var(--leaf); }
+.formBottom button { min-width: 13.5rem; min-height: 2.8rem; padding: .7rem 1rem; border: 0; border-radius: .6rem; color: white; background: var(--leaf); font-weight: 600; cursor: pointer; }
+.formBottom button:disabled { opacity: .65; cursor: wait; }
+.status { min-height: 1.2rem; margin: .8rem 0 0; color: var(--leaf); font-size: .85rem; }
+.error { color: #a33424; }
+.disclaimer { margin: .25rem 0 0; color: var(--muted); font-size: .72rem; }
+@media (max-width: 767px) { .container { width: calc(100% - 2rem); } .reservations { padding: 2rem 0; } .reservations h2 { max-width: 15rem; font-size: 1.85rem; } .subtitle { margin: .55rem 0 1.2rem; font-size: .8rem; } .form { padding: 1rem; } .fields { grid-template-columns: minmax(0, 1fr); gap: .8rem; } .field { gap: .35rem; } .field label { font-size: .75rem; } .field input { min-height: 2.4rem; font-size: .8rem; } .formBottom { align-items: stretch; flex-direction: column; gap: .8rem; margin-top: .9rem; } .consent { font-size: .72rem; } .formBottom button { width: 100%; min-width: 0; } .disclaimer { font-size: .68rem; } }

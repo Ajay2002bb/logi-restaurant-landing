@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Aarav Mehta",
+    "email": "aarav@example.com",
+    "partySize": 2,
+    "consent": true
+  },
+  {
+    "name": "",
+    "email": "wrong",
+    "partySize": 0,
+    "consent": false
+  }
+]

@@ -1,0 +1,25 @@
+Test_ID,Area,Viewport,Expected_Result,Actual_Result,Status,Evidence_File
+QA-01,Header,desktop,logo and four navigation destinations visible,Implemented in component/CSS; requires manual browser confirmation.,NOT RUN,README.md
+QA-02,Header,mobile,menu keyboard accessible and can be closed,Implemented in component/CSS; requires manual browser confirmation.,NOT RUN,README.md
+QA-03,Hero,desktop,copy and calls to action match reference,Implemented in component/CSS; requires manual browser confirmation.,NOT RUN,README.md
+QA-04,Hero,mobile,hero stacks without overflow,Implemented in component/CSS; requires manual browser confirmation.,NOT RUN,README.md
+QA-05,About,desktop,three feature cards,Implemented in component/CSS; requires manual browser confirmation.,NOT RUN,README.md
+QA-06,About,mobile,cards stack,Implemented in component/CSS; requires manual browser confirmation.,NOT RUN,README.md
+QA-07,Menu,desktop,three dish cards with images,Implemented in component/CSS; requires manual browser confirmation.,NOT RUN,README.md
+QA-08,Menu,mobile,dish text and images readable,Implemented in component/CSS; requires manual browser confirmation.,NOT RUN,README.md
+QA-09,Navigation,all,anchor links reach intended sections,Implemented in component/CSS; requires manual browser confirmation.,NOT RUN,README.md
+QA-10,Form,all,valid request returns HTTP 201,API integration returned HTTP 201 and request ID LR-00001 in local smoke test.,PASS,README.md
+QA-11,Form,all,blank name prevented,Client validation and API validation present; browser interaction not executed.,CODE REVIEW,README.md
+QA-12,Form,all,malformed email prevented,Client email pattern and API email pattern present; browser interaction not executed.,CODE REVIEW,README.md
+QA-13,Form,all,party size outside 1–12 prevented,Client/API require integer party size 1–12; browser interaction not executed.,CODE REVIEW,README.md
+QA-14,Form,all,consent required,Required checkbox and API consent=true validation present.,CODE REVIEW,README.md
+QA-15,Form,all,success state announced,Success text and role=status aria-live region implemented; screen-reader test pending.,CODE REVIEW,README.md
+QA-16,Form,all,server errors displayed,Non-2xx/network catch displays supplied failure message; UI test pending.,CODE REVIEW,README.md
+QA-17,Accessibility,all,labels and keyboard focus,"Labels, keyboard toggle, skip link and visible focus styles reviewed in source.",CODE REVIEW,README.md
+QA-18,Accessibility,all,semantic landmarks and heading order,Header/nav/main/section/form/footer landmarks and heading structure reviewed.,CODE REVIEW,README.md
+QA-19,Performance,desktop,optimized image sizes and lazy loading,Four source photos converted to WebP; below-fold menu photos lazy-load; dimensions set.,PASS,README.md
+QA-20,Responsive,375,no horizontal overflow,Mobile-first CSS and 320px minimum layout reviewed; browser viewport measurement not run.,NOT RUN,README.md
+QA-21,Responsive,768,tablet layout fluid,Fluid CSS grid and tablet transition included; browser viewport measurement not run.,NOT RUN,README.md
+QA-22,Responsive,1440,desktop reference matches,Desktop layout authored against supplied reference; browser screenshot comparison not run.,NOT RUN,README.md
+QA-23,Build,local,npm run build passes,"npm install timed out in environment; Vite unavailable, so build could not execute.",BLOCKED,README.md
+QA-24,Staging,live,URL loads and form has safe configuration,No staging deployment configured or published in this session.,NOT DONE,COMPLETION_NOTE.txt

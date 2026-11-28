@@ -1,0 +1,9 @@
+.footer { color: white; background: var(--evergreen); padding: 2.5rem 0; }
+.container { width: min(100% - 3rem, var(--page-width)); margin: 0 auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; }
+.footer p { margin: .55rem 0; color: #d5e0d8; font-size: .8rem; }
+.brand { margin: 0 !important; color: white !important; font-family: Georgia, 'Times New Roman', serif; font-size: 1.3rem !important; }
+.meta { margin-top: 1.5rem !important; font-size: .72rem !important; }
+.footer nav { display: flex; align-items: center; gap: .55rem; padding-bottom: .35rem; font-size: .75rem; }
+.footer nav a { text-decoration: none; }
+.footer nav a:hover { text-decoration: underline; }
+@media (max-width: 767px) { .container { width: calc(100% - 2rem); align-items: flex-start; flex-direction: column; gap: .8rem; } .footer { padding: 1.5rem 0; } .brand { font-size: 1rem !important; } .footer p { font-size: .72rem; } .meta { margin-top: .8rem !important; } }
